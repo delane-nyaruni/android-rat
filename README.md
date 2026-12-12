@@ -4,7 +4,6 @@ A streamlined, Python-based CLI tool designed to automate the generation, deploy
 This tool simplifies the decoupled parts of Android exploitation: generating APKs, managing session storms, handling zombie connections, and setting up ADB over Wi-Fi.
 
 ## Disclaimer
-
 **This tool is for educational purposes and authorized security testing only.** 
 Using this tool on devices you do not own or do not have explicit permission to test is illegal. The author is not responsible for any misuse or damage caused by this program. 
 
