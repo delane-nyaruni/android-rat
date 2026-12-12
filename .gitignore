@@ -1,0 +1,13 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Android RAT Generated Data
+android_rat/apk-build/
+android_rat/build-db/
+*.apk
+
+# OS generated files
+.DS_Store
+Thumbs.db

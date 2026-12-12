@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "android-rat"
+version = "0.1.0"
+description = "Automated Android Meterpreter builder and connector"
+authors = [{ name = "Ghost" }]
+dependencies = [
+    "pexpect>=4.8"
+]
+
+[project.scripts]
+android-rat = "cli:main"
+
+[tool.setuptools]
+packages = ["android_rat"]
+py-modules = ["cli"]
+
+[tool.setuptools.package-data]
+android_rat = ["devices-usb.bash"]
